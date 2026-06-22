@@ -28,7 +28,7 @@ engines:
   node: '>= 0.8.0'
 repository:
   type: 'git'
-  url: 'git://github.com/gkz/levn.git'
+  url: 'https://github.com/gkz/levn.git'
 scripts:
   test: 'make test'
 
